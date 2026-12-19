@@ -6,7 +6,7 @@ Típusbiztos Aknakereső **React 18**, **Vite** és **TypeScript** alapokon: fed
 többet, mint amennyit muszáj. Háromféleképpen játszhatsz: **klasszikus** négyzetes táblán, **hatszögletű** mezőkön hat szomszéddal és
 **időre** (annyi kezdő táblát, amennyit három perc alatt megoldasz). Az első kattintás mindig biztonságos, a számok számjegyként jelennek
 meg (a szín csak ráadás), a táblák pedig seedből készülnek, így a játékmotor teljesen tesztelhető.
-Önállóan is fut, **és** a **[Zoltan's Arcade](https://github.com/ZoliQua/Arcade-Game-Center)** tizenöt játékának egyike:
+Önállóan is fut, **és** a **[Zoltan's Arcade](https://github.com/ZoliQua/Arcade-Game-Center)** tizennyolc játékának egyike:
 játssz vele a [dulzoltan.hu/arcade/#/play/minesweeper](https://dulzoltan.hu/arcade/#/play/minesweeper) oldalon.
 
 [![CI](https://github.com/ZoliQua/Minesweeper-Game/actions/workflows/ci.yml/badge.svg)](https://github.com/ZoliQua/Minesweeper-Game/actions/workflows/ci.yml)
@@ -55,6 +55,9 @@ Minden játék önálló repó, amely a portálba is beépül. A mellékelt [`sr
 | ♠️ Solitaire | [Solitaire-Game](https://github.com/ZoliQua/Solitaire-Game) | Kártya |
 | 🎴 Ulti | [Ulti-Game](https://github.com/ZoliQua/Ulti-Game) | Kártya |
 | 🂡 Snapszer | [Snapszer-Game](https://github.com/ZoliQua/Snapszer-Game) | Kártya |
+| ♟️ Dáma | [Checkers-Game](https://github.com/ZoliQua/Checkers-Game) | Stratégia |
+| 🔳 Szudoku | [Sudoku-Game](https://github.com/ZoliQua/Sudoku-Game) | Logikai |
+| 🖼️ Nonogram | [Nonogram-Game](https://github.com/ZoliQua/Nonogram-Game) | Logikai |
 
 ## ✨ Funkciók
 

@@ -6,7 +6,7 @@ A type-safe Minesweeper built with **React 18**, **Vite** and **TypeScript**: op
 than you must. Three ways to play: **Classic** square boards, **Hexagonal** cells with six neighbours, and **Time attack**
 (as many beginner boards as you can clear in three minutes). The first click is always safe, numbers are drawn as digits
 (colour is only a bonus) and the boards are seeded, so the engine is fully testable.
-Runs on its own **and** as one of the fifteen games of **[Zoltan's Arcade](https://github.com/ZoliQua/Arcade-Game-Center)**:
+Runs on its own **and** as one of the eighteen games of **[Zoltan's Arcade](https://github.com/ZoliQua/Arcade-Game-Center)**:
 play it at [dulzoltan.hu/arcade/#/play/minesweeper](https://dulzoltan.hu/arcade/#/play/minesweeper).
 
 [![CI](https://github.com/ZoliQua/Minesweeper-Game/actions/workflows/ci.yml/badge.svg)](https://github.com/ZoliQua/Minesweeper-Game/actions/workflows/ci.yml)
@@ -55,6 +55,9 @@ Every game is a standalone repo that also plugs into the portal. They share one 
 | ♠️ Solitaire | [Solitaire-Game](https://github.com/ZoliQua/Solitaire-Game) | Cards |
 | 🎴 Ulti | [Ulti-Game](https://github.com/ZoliQua/Ulti-Game) | Cards |
 | 🂡 Snapszer | [Snapszer-Game](https://github.com/ZoliQua/Snapszer-Game) | Cards |
+| ♟️ Checkers | [Checkers-Game](https://github.com/ZoliQua/Checkers-Game) | Strategy |
+| 🔳 Sudoku | [Sudoku-Game](https://github.com/ZoliQua/Sudoku-Game) | Logic |
+| 🖼️ Nonogram | [Nonogram-Game](https://github.com/ZoliQua/Nonogram-Game) | Logic |
 
 ## ✨ Features
 
