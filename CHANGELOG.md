@@ -6,6 +6,13 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.1.2] - 2026-12-21
+
+### Fixed
+- The overlay shortcuts (Start with Space, the confirm card with Enter) work after a mouse click on a setup button (a
+  level or the cell shape): the card takes the key instead of the clicked control. A control reached with the keyboard,
+  or one inside the card, still answers the key itself.
+
 ## [1.1.1] - 2026-12-19
 
 ### Changed
