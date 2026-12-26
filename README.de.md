@@ -6,7 +6,7 @@ Ein typsicheres Minesweeper mit **React 18**, **Vite** und **TypeScript**: Öffn
 als du musst. Drei Spielweisen: **klassische** quadratische Spielfelder, **sechseckige** Felder mit sechs Nachbarn und **Gegen die Uhr**
 (so viele Anfänger-Spielfelder, wie du in drei Minuten räumst). Der erste Klick ist immer sicher, Zahlen erscheinen als Ziffern
 (Farbe ist nur eine Zugabe), und die Spielfelder werden aus einem Seed erzeugt, sodass die Spiellogik vollständig testbar ist.
-Läuft eigenständig **und** als eines der achtzehn Spiele von **[Zoltan's Arcade](https://github.com/ZoliQua/Arcade-Game-Center)**:
+Läuft eigenständig **und** als eines der einundzwanzig Spiele von **[Zoltan's Arcade](https://github.com/ZoliQua/Arcade-Game-Center)**:
 spiel es unter [dulzoltan.hu/arcade/#/play/minesweeper](https://dulzoltan.hu/arcade/#/play/minesweeper).
 
 [![CI](https://github.com/ZoliQua/Minesweeper-Game/actions/workflows/ci.yml/badge.svg)](https://github.com/ZoliQua/Minesweeper-Game/actions/workflows/ci.yml)
@@ -58,6 +58,9 @@ Jedes Spiel ist ein eigenständiges Repository, das sich auch in das Portal einf
 | ♟️ Dame | [Checkers-Game](https://github.com/ZoliQua/Checkers-Game) | Strategie |
 | 🔳 Sudoku | [Sudoku-Game](https://github.com/ZoliQua/Sudoku-Game) | Logik |
 | 🖼️ Nonogramm | [Nonogram-Game](https://github.com/ZoliQua/Nonogram-Game) | Logik |
+| 🌓 Reversi | [Reversi-Game](https://github.com/ZoliQua/Reversi-Game) | Strategie |
+| 🀫 Mahjong-Solitär | [Mahjong-Solitaire-Game](https://github.com/ZoliQua/Mahjong-Solitaire-Game) | Puzzle |
+| 🔤 Worträtsel | [Word-Guess-Game](https://github.com/ZoliQua/Word-Guess-Game) | Wortspiel |
 
 ## ✨ Funktionen
 

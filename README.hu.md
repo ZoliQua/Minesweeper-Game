@@ -6,7 +6,7 @@ Típusbiztos Aknakereső **React 18**, **Vite** és **TypeScript** alapokon: fed
 többet, mint amennyit muszáj. Háromféleképpen játszhatsz: **klasszikus** négyzetes táblán, **hatszögletű** mezőkön hat szomszéddal és
 **időre** (annyi kezdő táblát, amennyit három perc alatt megoldasz). Az első kattintás mindig biztonságos, a számok számjegyként jelennek
 meg (a szín csak ráadás), a táblák pedig seedből készülnek, így a játékmotor teljesen tesztelhető.
-Önállóan is fut, **és** a **[Zoltan's Arcade](https://github.com/ZoliQua/Arcade-Game-Center)** tizennyolc játékának egyike:
+Önállóan is fut, **és** a **[Zoltan's Arcade](https://github.com/ZoliQua/Arcade-Game-Center)** huszonegy játékának egyike:
 játssz vele a [dulzoltan.hu/arcade/#/play/minesweeper](https://dulzoltan.hu/arcade/#/play/minesweeper) oldalon.
 
 [![CI](https://github.com/ZoliQua/Minesweeper-Game/actions/workflows/ci.yml/badge.svg)](https://github.com/ZoliQua/Minesweeper-Game/actions/workflows/ci.yml)
@@ -58,6 +58,9 @@ Minden játék önálló repó, amely a portálba is beépül. A mellékelt [`sr
 | ♟️ Dáma | [Checkers-Game](https://github.com/ZoliQua/Checkers-Game) | Stratégia |
 | 🔳 Szudoku | [Sudoku-Game](https://github.com/ZoliQua/Sudoku-Game) | Logikai |
 | 🖼️ Nonogram | [Nonogram-Game](https://github.com/ZoliQua/Nonogram-Game) | Logikai |
+| 🌓 Reversi | [Reversi-Game](https://github.com/ZoliQua/Reversi-Game) | Stratégia |
+| 🀫 Mahjong pasziánsz | [Mahjong-Solitaire-Game](https://github.com/ZoliQua/Mahjong-Solitaire-Game) | Logikai |
+| 🔤 Szókitaláló | [Word-Guess-Game](https://github.com/ZoliQua/Word-Guess-Game) | Szójáték |
 
 ## ✨ Funkciók
 
