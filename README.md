@@ -6,7 +6,7 @@ A type-safe Minesweeper built with **React 18**, **Vite** and **TypeScript**: op
 than you must. Three ways to play: **Classic** square boards, **Hexagonal** cells with six neighbours, and **Time attack**
 (as many beginner boards as you can clear in three minutes). The first click is always safe, numbers are drawn as digits
 (colour is only a bonus) and the boards are seeded, so the engine is fully testable.
-Runs on its own **and** as one of the twenty-one games of **[Zoltan's Arcade](https://github.com/ZoliQua/Arcade-Game-Center)**:
+Runs on its own **and** as one of the twenty-four games of **[Zoltan's Arcade](https://github.com/ZoliQua/Arcade-Game-Center)**:
 play it at [dulzoltan.hu/arcade/#/play/minesweeper](https://dulzoltan.hu/arcade/#/play/minesweeper).
 
 [![CI](https://github.com/ZoliQua/Minesweeper-Game/actions/workflows/ci.yml/badge.svg)](https://github.com/ZoliQua/Minesweeper-Game/actions/workflows/ci.yml)
@@ -61,6 +61,9 @@ Every game is a standalone repo that also plugs into the portal. They share one 
 | 🌓 Reversi | [Reversi-Game](https://github.com/ZoliQua/Reversi-Game) | Strategy |
 | 🀫 Mahjong Solitaire | [Mahjong-Solitaire-Game](https://github.com/ZoliQua/Mahjong-Solitaire-Game) | Puzzle |
 | 🔤 Word Guess | [Word-Guess-Game](https://github.com/ZoliQua/Word-Guess-Game) | Word |
+| ⭕ Mill | [Mill-Game](https://github.com/ZoliQua/Mill-Game) | Strategy |
+| 🎲 Dice Poker | [Dice-Poker-Game](https://github.com/ZoliQua/Dice-Poker-Game) | Dice |
+| 🚀 Missile Defence | [Missile-Defense-Game](https://github.com/ZoliQua/Missile-Defense-Game) | Shooter |
 
 ## ✨ Features
 
